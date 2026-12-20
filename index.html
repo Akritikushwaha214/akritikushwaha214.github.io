@@ -164,6 +164,13 @@
   .group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
   .group li { font-size: 13.5px; padding: 4px 12px; border-radius: 999px; background: var(--mint); }
   .group p { font-size: 14px; color: var(--muted); }
+  .exp { background: var(--surface); border: 1px solid var(--line); border-radius: 26px; box-shadow: var(--shadow); padding: 26px 28px; display: flex; flex-direction: column; gap: 14px; }
+  .exp-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; }
+  .exp-top h3 { font-size: 1.45rem; }
+  .exp-top .when { font-family: var(--font-mono); font-size: 13px; color: var(--accent); }
+  .exp .org { color: var(--muted); font-size: 15px; }
+  .exp ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; max-width: 66ch; }
+  @media (max-width: 560px) { .exp { padding: 20px 18px; } }
   .cred { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 16px 22px; border-radius: 20px; background: var(--peach); }
   .cred strong { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; }
   .cred span { color: var(--muted); font-size: 14px; }
@@ -214,6 +221,7 @@
     </div>
     <nav aria-label="Sections">
       <a href="#findings">Findings</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Case studies</a>
       <a href="#skills">Skills</a>
       <a href="#about">About</a>
@@ -231,7 +239,7 @@
     <section class="intro" aria-labelledby="hello">
       <span class="eyebrow">Hello, I am Akriti.</span>
       <h2 id="hello">I turn messy tables into <mark>decisions</mark> a team can test.</h2>
-      <p class="lede">B.Tech CSE graduate (2026) who cleans the data, writes the SQL and builds the Power BI dashboard. My two main projects each end with a specific recommendation.</p>
+      <p class="lede">B.Tech CSE graduate (2026) who cleans the data, writes the SQL and builds the Power BI dashboard. I also completed a nearly 6-month remote Data Analyst internship. My two main projects each end with a specific recommendation.</p>
       <div class="facts-line"><span>SQL</span><span>Power BI</span><span>Excel</span><span>Python</span><span>SQL Gold, HackerRank</span></div>
     </section>
 
@@ -249,6 +257,18 @@
           <span class="go">Read the promotions case study &rarr;</span>
         </a>
       </div>
+    </section>
+
+    <section class="sec" id="experience" aria-labelledby="experience-h">
+      <div class="sec-head"><span class="label">Experience</span><h2 id="experience-h">Where I have worked with data</h2></div>
+      <article class="exp">
+        <div class="exp-top"><h3>Data Analyst Intern</h3><span class="when">Jun 2026 &ndash; Nov 2026</span></div>
+        <p class="org">Fabulous Mom Private Limited (Riquenza) &middot; Remote</p>
+        <ul>
+          <li>Completed a nearly 6-month remote internship reporting to the Director, working on data analysis and data management for the business.</li>
+          <li>Prepared reports and interpreted business data to support data-driven decision-making.</li>
+        </ul>
+      </article>
     </section>
 
     <section class="sec" id="projects" aria-labelledby="projects-h">
